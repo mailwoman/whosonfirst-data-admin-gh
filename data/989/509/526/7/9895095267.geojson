@@ -9,6 +9,19 @@
     "geom:bbox":"-0.217,5.583,-0.217,5.583",
     "geom:latitude":5.583,
     "geom:longitude":-0.217,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"13609055",
+    "gn:asciiname":"Ayawaso North Municipal",
+    "gn:country_code":"GH",
+    "gn:dem":14,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13609055,
+    "gn:latitude":5.583,
+    "gn:longitude":-0.217,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Ayawaso North Municipal",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13609055 (Ayawaso North Municipal): a level 2 division under GeoNames division 2300569 (Greater Accra Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13609055"
+        },
+        {
+            "citation":"GeoNames row 13609055: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13609055"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095267,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Ayawaso North",
     "wof:parent_id":85671353,
     "wof:placetype":"county",

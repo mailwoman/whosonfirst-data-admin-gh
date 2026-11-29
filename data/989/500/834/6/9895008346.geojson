@@ -9,6 +9,18 @@
     "geom:bbox":"-1.660359,9.371845,0.41752,10.707606",
     "geom:latitude":10.219054,
     "geom:longitude":-0.458249,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"North East",
+    "gn:country_code":"GH",
+    "gn:dem":226,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12105071,
+    "gn:latitude":10.4,
+    "gn:longitude":-0.6,
+    "gn:modification_date":"2021-02-04",
+    "gn:name":"North East",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "label:eng_x_preferred_longname":[
         "North East Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records East Mamprusi (1108759917), Saboba/ Chereponi (1108759929), West Mamprusi (1108759937). Each member is assigned to the region that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. The Saboba/Chereponi record (1108759929) spans the regional line: GeoNames files 41 of the 171 populated places inside it under Northern Region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12105071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12105071"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008346,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1795932526,
     "wof:name":"North East",
     "wof:parent_id":85632189,
     "wof:placetype":"region",

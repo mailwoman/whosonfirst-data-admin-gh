@@ -9,7 +9,20 @@
     "geom:bbox":"0.21404,6.56463,0.21404,6.56463",
     "geom:latitude":6.56463,
     "geom:longitude":0.21404,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"409",
+    "gn:asciiname":"South Dayi",
+    "gn:country_code":"GH",
+    "gn:dem":162,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":7649041,
+    "gn:latitude":6.56463,
+    "gn:longitude":0.21404,
+    "gn:modification_date":"2019-12-05",
+    "gn:name":"South Dayi",
     "gn:population":57337,
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 7649041 (South Dayi): a level 2 division under GeoNames division 2294234 (Volta Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7649041"
+        },
+        {
+            "citation":"GeoNames row 7649041: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7649041"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895095239,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"South Dayi",
     "wof:parent_id":85671357,
     "wof:placetype":"county",

@@ -9,7 +9,20 @@
     "geom:bbox":"-0.33912,5.55221,-0.33912,5.55221",
     "geom:latitude":5.55221,
     "geom:longitude":-0.33912,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"301",
+    "gn:asciiname":"Mandela",
+    "gn:country_code":"GH",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640505,
+    "gn:latitude":5.55221,
+    "gn:longitude":-0.33912,
+    "gn:modification_date":"2023-12-01",
+    "gn:name":"Mandela",
     "gn:population":77371,
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759909 (Ga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640505: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640505"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092898,
-    "wof:lastmodified":1795747393,
+    "wof:lastmodified":1795932526,
     "wof:name":"Mandela",
     "wof:parent_id":1108759909,
     "wof:placetype":"locality",

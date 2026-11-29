@@ -9,7 +9,20 @@
     "geom:bbox":"-1.33333,6.41667,-1.33333,6.41667",
     "geom:latitude":6.41667,
     "geom:longitude":-1.33333,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"608",
+    "gn:asciiname":"Bosome Freho",
+    "gn:country_code":"GH",
+    "gn:dem":192,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":7648967,
+    "gn:latitude":6.41667,
+    "gn:longitude":-1.33333,
+    "gn:modification_date":"2019-12-05",
+    "gn:name":"Bosome Freho",
     "gn:population":75607,
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 7648967 (Bosome Freho): a level 2 division under GeoNames division 2304116 (Ashanti Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7648967"
+        },
+        {
+            "citation":"GeoNames row 7648967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7648967"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895095232,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Bosome Freho",
     "wof:parent_id":85671331,
     "wof:placetype":"county",

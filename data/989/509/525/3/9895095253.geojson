@@ -9,6 +9,19 @@
     "geom:bbox":"-0.26593,9.40345,-0.26593,9.40345",
     "geom:latitude":9.40345,
     "geom:longitude":-0.26593,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"824",
+    "gn:asciiname":"Mion",
+    "gn:country_code":"GH",
+    "gn:dem":241,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12105110,
+    "gn:latitude":9.40345,
+    "gn:longitude":-0.26593,
+    "gn:modification_date":"2019-12-03",
+    "gn:name":"Mion",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12105110 (Mion): a level 2 division under GeoNames division 2297169 (Northern Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12105110"
+        },
+        {
+            "citation":"GeoNames row 12105110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12105110"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095253,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Mion",
     "wof:parent_id":85671319,
     "wof:placetype":"county",

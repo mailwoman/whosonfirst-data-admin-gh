@@ -9,6 +9,19 @@
     "geom:bbox":"-0.554,6.165,-0.554,6.165",
     "geom:latitude":6.165,
     "geom:longitude":-0.554,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"13609042",
+    "gn:asciiname":"Abuakwa South Municipal",
+    "gn:country_code":"GH",
+    "gn:dem":318,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13609042,
+    "gn:latitude":6.165,
+    "gn:longitude":-0.554,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Abuakwa South Municipal",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13609042 (Abuakwa South Municipal): a level 2 division under GeoNames division 2301360 (Eastern Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13609042"
+        },
+        {
+            "citation":"GeoNames row 13609042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13609042"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095261,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Abuakwa South",
     "wof:parent_id":85671343,
     "wof:placetype":"county",

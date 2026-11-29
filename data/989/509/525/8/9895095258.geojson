@@ -9,6 +9,19 @@
     "geom:bbox":"-1.57,6.7,-1.57,6.7",
     "geom:latitude":6.7,
     "geom:longitude":-1.57,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"13609033",
+    "gn:asciiname":"Oforikrom",
+    "gn:country_code":"GH",
+    "gn:dem":270,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13609033,
+    "gn:latitude":6.7,
+    "gn:longitude":-1.57,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Oforikrom",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13609033 (Oforikrom): a level 2 division under GeoNames division 2304116 (Ashanti Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13609033"
+        },
+        {
+            "citation":"GeoNames row 13609033: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13609033"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095258,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Oforikrom",
     "wof:parent_id":85671331,
     "wof:placetype":"county",

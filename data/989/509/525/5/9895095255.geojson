@@ -9,6 +9,19 @@
     "geom:bbox":"0.43152,9.21697,0.43152,9.21697",
     "geom:latitude":9.21697,
     "geom:longitude":0.43152,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"825",
+    "gn:asciiname":"Tatale-Sangule District",
+    "gn:country_code":"GH",
+    "gn:dem":124,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12105113,
+    "gn:latitude":9.21697,
+    "gn:longitude":0.43152,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Tatale-Sangule District",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12105113 (Tatale-Sangule District): a level 2 division under GeoNames division 2297169 (Northern Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12105113"
+        },
+        {
+            "citation":"GeoNames row 12105113: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12105113"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095255,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Tatale-Sangule",
     "wof:parent_id":85671319,
     "wof:placetype":"county",

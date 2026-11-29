@@ -9,6 +9,19 @@
     "geom:bbox":"-0.15916,5.58682,-0.15916,5.58682",
     "geom:latitude":5.58682,
     "geom:longitude":-0.15916,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"312",
+    "gn:asciiname":"La Dade Kotopon",
+    "gn:country_code":"GH",
+    "gn:dem":37,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12105087,
+    "gn:latitude":5.58682,
+    "gn:longitude":-0.15916,
+    "gn:modification_date":"2019-12-03",
+    "gn:name":"La Dade Kotopon",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12105087 (La Dade Kotopon): a level 2 division under GeoNames division 2300569 (Greater Accra Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12105087"
+        },
+        {
+            "citation":"GeoNames row 12105087: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12105087"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095247,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"La Dade Kotopon",
     "wof:parent_id":85671353,
     "wof:placetype":"county",

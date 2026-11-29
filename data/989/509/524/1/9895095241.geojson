@@ -9,6 +9,19 @@
     "geom:bbox":"-1.28184,10.23304,-1.28184,10.23304",
     "geom:latitude":10.23304,
     "geom:longitude":-1.28184,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"826",
+    "gn:asciiname":"Mamprugo Moaduri District",
+    "gn:country_code":"GH",
+    "gn:dem":143,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":10303516,
+    "gn:latitude":10.23304,
+    "gn:longitude":-1.28184,
+    "gn:modification_date":"2019-12-08",
+    "gn:name":"Mamprugo Moaduri District",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 10303516 (Mamprugo Moaduri District): a level 2 division under GeoNames division 12105071 (North East).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/10303516"
+        },
+        {
+            "citation":"GeoNames row 10303516: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/10303516"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095241,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Mamprugo Moaduri",
     "wof:parent_id":9895008346,
     "wof:placetype":"county",
