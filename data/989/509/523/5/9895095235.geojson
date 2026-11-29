@@ -9,7 +9,20 @@
     "geom:bbox":"-0.31516,5.67252,-0.31516,5.67252",
     "geom:latitude":5.67252,
     "geom:longitude":-0.31516,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"302",
+    "gn:asciiname":"Ga West",
+    "gn:country_code":"GH",
+    "gn:dem":37,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":7648981,
+    "gn:latitude":5.67252,
+    "gn:longitude":-0.31516,
+    "gn:modification_date":"2019-12-05",
+    "gn:name":"Ga West",
     "gn:population":268557,
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 7648981 (Ga West): a level 2 division under GeoNames division 2300569 (Greater Accra Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7648981"
+        },
+        {
+            "citation":"GeoNames row 7648981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7648981"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895095235,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Ga West",
     "wof:parent_id":85671353,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"-0.28475,5.62518,-0.28475,5.62518",
     "geom:latitude":5.62518,
     "geom:longitude":-0.28475,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"311",
+    "gn:asciiname":"Ga Central Municipal Assembly",
+    "gn:country_code":"GH",
+    "gn:dem":86,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":10375753,
+    "gn:latitude":5.62518,
+    "gn:longitude":-0.28475,
+    "gn:modification_date":"2019-12-05",
+    "gn:name":"Ga Central Municipal Assembly",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 10375753 (Ga Central Municipal Assembly): a level 2 division under GeoNames division 2300569 (Greater Accra Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/10375753"
+        },
+        {
+            "citation":"GeoNames row 10375753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/10375753"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095243,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Ga Central",
     "wof:parent_id":85671353,
     "wof:placetype":"county",

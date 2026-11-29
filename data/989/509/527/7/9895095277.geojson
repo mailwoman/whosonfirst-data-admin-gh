@@ -9,6 +9,19 @@
     "geom:bbox":"-2,5.79,-2,5.79",
     "geom:latitude":5.79,
     "geom:longitude":-2.0,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"13609070",
+    "gn:asciiname":"Amenfi West Municipal",
+    "gn:country_code":"GH",
+    "gn:dem":236,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13609070,
+    "gn:latitude":5.79,
+    "gn:longitude":-2,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Amenfi West Municipal",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13609070 (Amenfi West Municipal): a level 2 division under GeoNames division 2294076 (Western Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13609070"
+        },
+        {
+            "citation":"GeoNames row 13609070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13609070"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095277,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Amenfi West",
     "wof:parent_id":85671347,
     "wof:placetype":"county",

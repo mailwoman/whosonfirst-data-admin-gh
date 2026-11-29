@@ -9,7 +9,20 @@
     "geom:bbox":"-0.76667,6.55,-0.76667,6.55",
     "geom:latitude":6.55,
     "geom:longitude":-0.76667,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"518",
+    "gn:asciiname":"Kwahu West",
+    "gn:country_code":"GH",
+    "gn:dem":230,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":7649005,
+    "gn:latitude":6.55,
+    "gn:longitude":-0.76667,
+    "gn:modification_date":"2019-12-05",
+    "gn:name":"Kwahu West",
     "gn:population":117051,
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 7649005 (Kwahu West): a level 2 division under GeoNames division 2301360 (Eastern Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7649005"
+        },
+        {
+            "citation":"GeoNames row 7649005: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7649005"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895095238,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Kwahu West",
     "wof:parent_id":85671343,
     "wof:placetype":"county",

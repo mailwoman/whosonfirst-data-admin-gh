@@ -9,6 +9,19 @@
     "geom:bbox":"-0.21,5.575,-0.21,5.575",
     "geom:latitude":5.575,
     "geom:longitude":-0.21,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"13609053",
+    "gn:asciiname":"Ayawaso Central Muncipal",
+    "gn:country_code":"GH",
+    "gn:dem":28,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13609053,
+    "gn:latitude":5.575,
+    "gn:longitude":-0.21,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Ayawaso Central Muncipal",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13609053 (Ayawaso Central Muncipal): a level 2 division under GeoNames division 2300569 (Greater Accra Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13609053"
+        },
+        {
+            "citation":"GeoNames row 13609053: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13609053"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095265,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Ayawaso Central",
     "wof:parent_id":85671353,
     "wof:placetype":"county",

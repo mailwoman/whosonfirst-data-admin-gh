@@ -9,7 +9,20 @@
     "geom:bbox":"-2.31667,7.86667,-2.31667,7.86667",
     "geom:latitude":7.86667,
     "geom:longitude":-2.31667,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"713",
+    "gn:asciiname":"Tain",
+    "gn:country_code":"GH",
+    "gn:dem":272,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":7649049,
+    "gn:latitude":7.86667,
+    "gn:longitude":-2.31667,
+    "gn:modification_date":"2019-12-08",
+    "gn:name":"Tain",
     "gn:population":108532,
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 7649049 (Tain): a level 2 division under GeoNames division 12105069 (Bono).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7649049"
+        },
+        {
+            "citation":"GeoNames row 7649049: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7649049"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895095240,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Tain",
     "wof:parent_id":9895008345,
     "wof:placetype":"county",

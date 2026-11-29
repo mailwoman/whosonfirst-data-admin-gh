@@ -9,6 +9,19 @@
     "geom:bbox":"0.41421,6.90854,0.41421,6.90854",
     "geom:latitude":6.90854,
     "geom:longitude":0.41421,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"423",
+    "gn:asciiname":"Afadzato South",
+    "gn:country_code":"GH",
+    "gn:dem":151,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12105095,
+    "gn:latitude":6.90854,
+    "gn:longitude":0.41421,
+    "gn:modification_date":"2019-12-03",
+    "gn:name":"Afadzato South",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12105095 (Afadzato South): a level 2 division under GeoNames division 2294234 (Volta Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12105095"
+        },
+        {
+            "citation":"GeoNames row 12105095: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12105095"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095250,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Afadzato South",
     "wof:parent_id":85671357,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"-0.07935,7.04446,-0.07935,7.04446",
     "geom:latitude":7.04446,
     "geom:longitude":-0.07935,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"521",
+    "gn:asciiname":"Kwahu North",
+    "gn:country_code":"GH",
+    "gn:dem":189,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":7649004,
+    "gn:latitude":7.04446,
+    "gn:longitude":-0.07935,
+    "gn:modification_date":"2019-12-05",
+    "gn:name":"Kwahu North",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 7649004 (Kwahu North): a level 2 division under GeoNames division 2301360 (Eastern Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7649004"
+        },
+        {
+            "citation":"GeoNames row 7649004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7649004"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095237,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Kwahu North",
     "wof:parent_id":85671343,
     "wof:placetype":"county",

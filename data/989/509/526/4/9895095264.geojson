@@ -9,6 +9,19 @@
     "geom:bbox":"-0.079,6.017,-0.079,6.017",
     "geom:latitude":6.017,
     "geom:longitude":-0.079,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"13609049",
+    "gn:asciiname":"Okere Municipal District",
+    "gn:country_code":"GH",
+    "gn:dem":401,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13609049,
+    "gn:latitude":6.017,
+    "gn:longitude":-0.079,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Okere Municipal District",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13609049 (Okere Municipal District): a level 2 division under GeoNames division 2301360 (Eastern Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13609049"
+        },
+        {
+            "citation":"GeoNames row 13609049: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13609049"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095264,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Okere",
     "wof:parent_id":85671343,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"-1.32349,8.9242,-1.32349,8.9242",
     "geom:latitude":8.9242,
     "geom:longitude":-1.32349,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"804",
+    "gn:asciiname":"Central Gonja",
+    "gn:country_code":"GH",
+    "gn:dem":114,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":7648970,
+    "gn:latitude":8.9242,
+    "gn:longitude":-1.32349,
+    "gn:modification_date":"2019-12-08",
+    "gn:name":"Central Gonja",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 7648970 (Central Gonja): a level 2 division under GeoNames division 12105074 (Savannah).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7648970"
+        },
+        {
+            "citation":"GeoNames row 7648970: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7648970"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095233,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Central Gonja",
     "wof:parent_id":9895008348,
     "wof:placetype":"county",

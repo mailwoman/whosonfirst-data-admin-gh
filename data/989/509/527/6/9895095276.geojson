@@ -9,6 +9,19 @@
     "geom:bbox":"-2.2,6.45,-2.2,6.45",
     "geom:latitude":6.45,
     "geom:longitude":-2.2,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"13609069",
+    "gn:asciiname":"Amenfi Central District",
+    "gn:country_code":"GH",
+    "gn:dem":190,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":13609069,
+    "gn:latitude":6.45,
+    "gn:longitude":-2.2,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Amenfi Central District",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 13609069 (Amenfi Central District): a level 2 division under GeoNames division 2294076 (Western Region).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13609069"
+        },
+        {
+            "citation":"GeoNames row 13609069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/13609069"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095276,
-    "wof:lastmodified":1795896582,
+    "wof:lastmodified":1795932526,
     "wof:name":"Amenfi Central",
     "wof:parent_id":85671347,
     "wof:placetype":"county",
