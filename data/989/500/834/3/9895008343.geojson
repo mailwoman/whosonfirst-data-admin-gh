@@ -9,6 +9,18 @@
     "geom:bbox":"-2.866421,6.363657,-1.849843,7.418148",
     "geom:latitude":6.913615,
     "geom:longitude":-2.447075,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Ahafo",
+    "gn:country_code":"GH",
+    "gn:dem":254,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12105072,
+    "gn:latitude":7,
+    "gn:longitude":-2.45,
+    "gn:modification_date":"2021-02-04",
+    "gn:name":"Ahafo",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "label:eng_x_preferred_longname":[
         "Ahafo Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Asunafo (1108759811), Asutifi (1108759813), Tano (1108759835). Each member is assigned to the region that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12105072: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12105072"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008343,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1795932526,
     "wof:name":"Ahafo",
     "wof:parent_id":85632189,
     "wof:placetype":"region",

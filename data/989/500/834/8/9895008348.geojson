@@ -9,6 +9,18 @@
     "geom:bbox":"-2.78023,7.96566,0.220381,10.103303",
     "geom:latitude":9.01544,
     "geom:longitude":-1.486305,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Savannah",
+    "gn:country_code":"GH",
+    "gn:dem":202,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12105074,
+    "gn:latitude":9.15,
+    "gn:longitude":-1.6,
+    "gn:modification_date":"2025-06-18",
+    "gn:name":"Savannah",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "label:eng_x_preferred_longname":[
         "Savannah Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Bole (1108759913), Gonja East (1108759919), Gonja West (1108759921). Each member is assigned to the region that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12105074: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12105074"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008348,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1795932526,
     "wof:name":"Savannah",
     "wof:parent_id":85632189,
     "wof:placetype":"region",

@@ -9,6 +9,18 @@
     "geom:bbox":"-0.382064,7.071896,0.731428,8.779339",
     "geom:latitude":7.990114,
     "geom:longitude":0.280062,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Oti",
+    "gn:country_code":"GH",
+    "gn:dem":114,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12105070,
+    "gn:latitude":7.9,
+    "gn:longitude":0.3,
+    "gn:modification_date":"2021-01-20",
+    "gn:name":"Oti",
+    "gn:timezone":"Africa/Accra",
     "iso:country":"GH",
     "label:eng_x_preferred_longname":[
         "Oti Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Jasikan (1108759975), Kadjebi (1108759979), Krachi (1108759987), Nkwanta (1108759989). Each member is assigned to the region that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12105070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12105070"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008347,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1795932526,
     "wof:name":"Oti",
     "wof:parent_id":85632189,
     "wof:placetype":"region",
