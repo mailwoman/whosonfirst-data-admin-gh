@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.41558,10.3384,-0.37558,10.3784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992728254299: \"c3e97950-1ad7-440f-91f4-32b2fe3b3523\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299242
+        "gn:id":2299242,
+        "ovtr:id":"c3e97950-1ad7-440f-91f4-32b2fe3b3523"
     },
     "wof:country":"GH",
     "wof:geomhash":"95e79265dd2d4d004abe53eb8b7560e7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260098389,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kpalvaka",
     "wof:parent_id":1108759917,
     "wof:placetype":"locality",

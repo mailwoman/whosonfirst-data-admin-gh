@@ -26,6 +26,12 @@
     "lbl:bbox":"0.28351,10.05606,0.32351,10.09606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023874057346: \"f30e7ece-bd0f-40d2-b428-ca819c05f87a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2294950
+        "gn:id":2294950,
+        "ovtr:id":"f30e7ece-bd0f-40d2-b428-ca819c05f87a"
     },
     "wof:country":"GH",
     "wof:geomhash":"998777dbe9e3bc5e02b4023e4c6993ff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209412691,
-    "wof:lastmodified":1566638082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tachegu",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

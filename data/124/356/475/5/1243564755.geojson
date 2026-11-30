@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.79233,5.9209,-1.75233,5.9609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046042575635: \"f4e9c35c-5ac7-4a95-93cd-93c484e6665f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297827
+        "gn:id":2297827,
+        "ovtr:id":"f4e9c35c-5ac7-4a95-93cd-93c484e6665f"
     },
     "wof:country":"GH",
     "wof:geomhash":"3670d8b301e1219290acafac1f7a4eac",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243564755,
-    "wof:lastmodified":1566638537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mradan",
     "wof:parent_id":1108759865,
     "wof:placetype":"locality",

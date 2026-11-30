@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.36603,5.26395,-1.32603,5.30395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879554492494: \"c2995bd8-4528-4d2e-a2de-260eec671864\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296852
+        "gn:id":2296852,
+        "ovtr:id":"c2995bd8-4528-4d2e-a2de-260eec671864"
     },
     "wof:country":"GH",
     "wof:geomhash":"01d707d570f0be2dc8c220ba8e3ee3e3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360199325,
-    "wof:lastmodified":1566638398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyamieni",
     "wof:parent_id":1108759863,
     "wof:placetype":"locality",

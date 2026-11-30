@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.37,6.86333,-2.33,6.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988318839322: \"33762da6-0417-42d5-bf7e-0997efb9f50d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299111
+        "gn:id":2299111,
+        "ovtr:id":"33762da6-0417-42d5-bf7e-0997efb9f50d"
     },
     "wof:country":"GH",
     "wof:geomhash":"dbc66b1a8288aca004989909cf980d0c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343868139,
-    "wof:lastmodified":1566637773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krakosua",
     "wof:parent_id":1108759777,
     "wof:placetype":"locality",

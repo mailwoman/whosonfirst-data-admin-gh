@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.433,6.02558,-0.393,6.06558",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619663239541: \"7fcfaa88-88c2-4917-9762-56fa4fdce339\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304835
+        "gn:id":2304835,
+        "ovtr:id":"7fcfaa88-88c2-4917-9762-56fa4fdce339"
     },
     "wof:country":"GH",
     "wof:geomhash":"53d5c64441de3a598b5f3b8e3dbb40bd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276883223,
-    "wof:lastmodified":1566637935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amanhia",
     "wof:parent_id":1108759895,
     "wof:placetype":"locality",

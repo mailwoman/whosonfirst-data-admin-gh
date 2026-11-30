@@ -27,6 +27,12 @@
     "lbl:bbox":"-0.65333,7.66333,-0.61333,7.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553899000816: \"c6325ead-872b-40fa-8923-d4d1b14385bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301385
+        "gn:id":2301385,
+        "ovtr:id":"c6325ead-872b-40fa-8923-d4d1b14385bf"
     },
     "wof:country":"GH",
     "wof:geomhash":"ae2f71e7d99a65b8a8d7f1e3dd2bbf86",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360094925,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dwan",
     "wof:parent_id":1108759829,
     "wof:placetype":"locality",

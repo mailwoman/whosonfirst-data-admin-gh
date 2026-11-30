@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.75898,6.18687,-1.71898,6.22687",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032832378525: \"916ecda6-aa9f-4f6a-9137-dcce06a7f6ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297020
+        "gn:id":2297020,
+        "ovtr:id":"916ecda6-aa9f-4f6a-9137-dcce06a7f6ea"
     },
     "wof:country":"GH",
     "wof:geomhash":"81122c89b55514841c95211fc7a68341",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344075017,
-    "wof:lastmodified":1566637677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wiase",
     "wof:parent_id":1108759783,
     "wof:placetype":"locality",

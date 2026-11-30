@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.03507,7.17017,-0.99507,7.21017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747796905948: \"71689309-ed0d-480d-bfa6-187bca8ee6bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302262
+        "gn:id":2302262,
+        "ovtr:id":"71689309-ed0d-480d-bfa6-187bca8ee6bc"
     },
     "wof:country":"GH",
     "wof:geomhash":"638583ae4c77abc370088766b5158e4f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242988871,
-    "wof:lastmodified":1566638555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheriasi",
     "wof:parent_id":1108759809,
     "wof:placetype":"locality",

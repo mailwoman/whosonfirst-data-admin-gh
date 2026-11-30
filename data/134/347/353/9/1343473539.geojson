@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.00369,6.12671,0.03631,6.16671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697428429553: \"974bbb3c-2616-45a3-b1f2-aa5a889e71bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305527
+        "gn:id":2305527,
+        "ovtr:id":"974bbb3c-2616-45a3-b1f2-aa5a889e71bd"
     },
     "wof:country":"GH",
     "wof:geomhash":"5060c9dfa88291b7be7104a9e785fb91",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343473539,
-    "wof:lastmodified":1566637694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agomanya",
     "wof:parent_id":1108759891,
     "wof:placetype":"locality",

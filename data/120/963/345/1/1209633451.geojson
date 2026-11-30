@@ -26,6 +26,12 @@
     "lbl:bbox":"0.18145,9.34344,0.22145,9.38344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623380404349: \"4c38af0b-df4b-423b-b459-a6b6c2e078db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2294587
+        "gn:id":2294587,
+        "ovtr:id":"4c38af0b-df4b-423b-b459-a6b6c2e078db"
     },
     "wof:country":"GH",
     "wof:geomhash":"b250b9f3a4d66d19e79833ab76d71be9",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209633451,
-    "wof:lastmodified":1566638070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tindan",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

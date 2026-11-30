@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.02826,6.56759,-2.98826,6.60759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294958047314: \"bc5ccf34-c263-4cf4-ae6d-56633d62f403\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305264
+        "gn:id":2305264,
+        "ovtr:id":"bc5ccf34-c263-4cf4-ae6d-56633d62f403"
     },
     "wof:country":"GH",
     "wof:geomhash":"22da8dfc0bd415a37ce4c5d3d64c31d3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260304169,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adwufia",
     "wof:parent_id":1108760003,
     "wof:placetype":"locality",

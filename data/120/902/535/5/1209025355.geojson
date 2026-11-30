@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.19927,4.95922,-2.15927,4.99922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803622844827: \"39967910-781e-4cea-a9c2-92b51d200760\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299474
+        "gn:id":2299474,
+        "ovtr:id":"39967910-781e-4cea-a9c2-92b51d200760"
     },
     "wof:country":"GH",
     "wof:geomhash":"61a613f0b3ce3f43494e08d703729aec",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209025355,
-    "wof:lastmodified":1566638126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kukoavile",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

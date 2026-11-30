@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.52725,6.2259,-1.48725,6.2659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8374510305349: \"fca273cf-15d6-4eaf-b125-c358e9d1f9e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304248
+        "gn:id":2304248,
+        "ovtr:id":"fca273cf-15d6-4eaf-b125-c358e9d1f9e8"
     },
     "wof:country":"GH",
     "wof:geomhash":"3c490824ff0140d021f5798faa0003b3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326744913,
-    "wof:lastmodified":1566637523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adanse Asokwa",
     "wof:parent_id":1108759771,
     "wof:placetype":"locality",

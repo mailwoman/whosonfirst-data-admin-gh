@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.28187,6.73226,-1.24187,6.77226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651695938404: \"0ec42e28-c3ee-4ec5-a3b4-09be73f0ad09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298633
+        "gn:id":2298633,
+        "ovtr:id":"0ec42e28-c3ee-4ec5-a3b4-09be73f0ad09"
     },
     "wof:country":"GH",
     "wof:geomhash":"476a523ac82612b2699956f029dc5ccb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276557899,
-    "wof:lastmodified":1566638030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwankwanua",
     "wof:parent_id":1108759807,
     "wof:placetype":"locality",

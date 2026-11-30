@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.52424,5.7162,-0.48424,5.7562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164575729985: \"fd247ec8-59c4-4d34-ac11-b1e4756bfa0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297094
+        "gn:id":2297094,
+        "ovtr:id":"fd247ec8-59c4-4d34-ac11-b1e4756bfa0f"
     },
     "wof:country":"GH",
     "wof:geomhash":"bd75c92211fb6ae8d0a57a2690d64a86",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193154591,
-    "wof:lastmodified":1566638180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nsuobri",
     "wof:parent_id":1108759897,
     "wof:placetype":"locality",

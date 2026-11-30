@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.63226,6.32911,-1.59226,6.36911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860826504450: \"bbaeafc4-ca94-4160-9f28-2e0a64705e38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301315
+        "gn:id":2301315,
+        "ovtr:id":"bbaeafc4-ca94-4160-9f28-2e0a64705e38"
     },
     "wof:country":"GH",
     "wof:geomhash":"0247077b2190bac56798683380531539",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343477189,
-    "wof:lastmodified":1566637702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adibrim",
     "wof:parent_id":1108759783,
     "wof:placetype":"locality",

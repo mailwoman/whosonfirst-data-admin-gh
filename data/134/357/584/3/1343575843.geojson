@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.22693,10.35522,-1.18693,10.39522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394328727488: \"efcf06a0-e1d8-444a-b04b-91b52f7c78a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299724
+        "gn:id":2299724,
+        "ovtr:id":"efcf06a0-e1d8-444a-b04b-91b52f7c78a7"
     },
     "wof:country":"GH",
     "wof:geomhash":"b393dfc342c026a7603514881126af70",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343575843,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katigiri",
     "wof:parent_id":1108759937,
     "wof:placetype":"locality",

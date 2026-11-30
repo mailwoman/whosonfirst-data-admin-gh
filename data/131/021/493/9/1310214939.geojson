@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.32345,10.47587,-1.28345,10.51587",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953904059670: \"80b5c70c-bbf1-4e32-bfae-454eabe00df2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299748
+        "gn:id":2299748,
+        "ovtr:id":"80b5c70c-bbf1-4e32-bfae-454eabe00df2"
     },
     "wof:country":"GH",
     "wof:geomhash":"031ab4887eb43ca7a2692c77d0f93e01",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310214939,
-    "wof:lastmodified":1566638325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasisa",
     "wof:parent_id":1108759951,
     "wof:placetype":"locality",

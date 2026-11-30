@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.37641,5.71815,-0.33641,5.75815",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829532316366: \"149b9f76-90ab-4278-bba2-d90c188b88c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305298
+        "gn:id":2305298,
+        "ovtr:id":"149b9f76-90ab-4278-bba2-d90c188b88c8"
     },
     "wof:country":"GH",
     "wof:geomhash":"18faf290de73cc160f0cbc460e200253",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326944047,
-    "wof:lastmodified":1566637541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adzen Kotoku",
     "wof:parent_id":1108759909,
     "wof:placetype":"locality",

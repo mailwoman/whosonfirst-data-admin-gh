@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.5909,6.77018,-1.5509,6.81018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8603850715200: \"5b869078-962f-4265-86f2-5e939f4362e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298223
+        "gn:id":2298223,
+        "ovtr:id":"5b869078-962f-4265-86f2-5e939f4362e8"
     },
     "wof:country":"GH",
     "wof:geomhash":"c2b55187514e90bb70fbb17262fe7a14",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343373729,
-    "wof:lastmodified":1566637660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mamponten",
     "wof:parent_id":1108759803,
     "wof:placetype":"locality",

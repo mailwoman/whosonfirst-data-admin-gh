@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.21313,6.29197,-0.17313,6.33197",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069021617635: \"068dbbca-01af-4eeb-91e8-fa6ec0e6e49e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295462
+        "gn:id":2295462,
+        "ovtr:id":"068dbbca-01af-4eeb-91e8-fa6ec0e6e49e"
     },
     "wof:country":"GH",
     "wof:geomhash":"a78a81675ca8212b2e42506d1483e82b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259598075,
-    "wof:lastmodified":1566638648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sekasua",
     "wof:parent_id":1108759899,
     "wof:placetype":"locality",

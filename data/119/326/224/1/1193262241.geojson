@@ -27,6 +27,12 @@
     "lbl:bbox":"-0.10333,10.79667,-0.06333,10.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796454342069: \"a04629d6-4be8-4f35-bb95-dc266a90998d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296030
+        "gn:id":2296030,
+        "ovtr:id":"a04629d6-4be8-4f35-bb95-dc266a90998d"
     },
     "wof:country":"GH",
     "wof:geomhash":"2f8273573d4109f07e7e93167c430014",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193262241,
-    "wof:lastmodified":1566638200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Natinga",
     "wof:parent_id":1108759943,
     "wof:placetype":"locality",

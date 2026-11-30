@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.75449,7.6377,-1.71449,7.6777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050837981752: \"7cea62e7-0afe-4138-857d-8c5be6323672\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295952
+        "gn:id":2295952,
+        "ovtr:id":"7cea62e7-0afe-4138-857d-8c5be6323672"
     },
     "wof:country":"GH",
     "wof:geomhash":"c3802beea7a897d05572653b3ddfaa4d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259994457,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinehi",
     "wof:parent_id":1108759827,
     "wof:placetype":"locality",

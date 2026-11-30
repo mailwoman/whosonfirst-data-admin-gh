@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.18573,6.03334,-1.14573,6.07334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044909893048: \"a44064e3-19a7-427c-b345-ba230702c285\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305895
+        "gn:id":2305895,
+        "ovtr:id":"a44064e3-19a7-427c-b345-ba230702c285"
     },
     "wof:country":"GH",
     "wof:geomhash":"7caae639d694eb8ad284aa137b58f6dc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310120475,
-    "wof:lastmodified":1566638267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adibeasi",
     "wof:parent_id":1108759877,
     "wof:placetype":"locality",

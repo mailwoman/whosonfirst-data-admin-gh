@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.01588,5.35915,-0.97588,5.39915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955822357820: \"b0813c9b-70c5-42f1-b8fe-7300dc418f8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304556
+        "gn:id":2304556,
+        "ovtr:id":"b0813c9b-70c5-42f1-b8fe-7300dc418f8d"
     },
     "wof:country":"GH",
     "wof:geomhash":"006fb2669a50cee7222758e1674ee5c7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226457069,
-    "wof:lastmodified":1566638696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ankukrom",
     "wof:parent_id":1108759845,
     "wof:placetype":"locality",

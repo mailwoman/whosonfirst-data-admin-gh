@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.78584,10.35723,-0.74584,10.39723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531285295314: \"30b74d22-2291-476e-912d-a026f2e30d37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297494
+        "gn:id":2297494,
+        "ovtr:id":"30b74d22-2291-476e-912d-a026f2e30d37"
     },
     "wof:country":"GH",
     "wof:geomhash":"6602460b56eddea3ee1f0b5024a2433d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1210034521,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nayawko",
     "wof:parent_id":1108759937,
     "wof:placetype":"locality",

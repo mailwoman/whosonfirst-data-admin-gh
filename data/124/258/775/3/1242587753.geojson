@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.26142,5.43501,-1.22142,5.47501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650657318665: \"b45e2e79-6f0c-46b2-8a62-c834ec569213\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2294344
+        "gn:id":2294344,
+        "ovtr:id":"b45e2e79-6f0c-46b2-8a62-c834ec569213"
     },
     "wof:country":"GH",
     "wof:geomhash":"1c42db303a389d012d9066d6f0efc68f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242587753,
-    "wof:lastmodified":1566638506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumfukro",
     "wof:parent_id":1108759849,
     "wof:placetype":"locality",

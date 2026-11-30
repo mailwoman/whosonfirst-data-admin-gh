@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.27031,5.91758,-0.23031,5.95758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968012304550: \"c7f76e11-9344-4aaf-9046-dde3a54c787a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295222
+        "gn:id":2295222,
+        "ovtr:id":"c7f76e11-9344-4aaf-9046-dde3a54c787a"
     },
     "wof:country":"GH",
     "wof:geomhash":"b0ea0eebf84a362397360a2a8a9b8ddc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327343549,
-    "wof:lastmodified":1566637565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonkonya",
     "wof:parent_id":1108759871,
     "wof:placetype":"locality",

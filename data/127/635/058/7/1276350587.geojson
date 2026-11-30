@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.36272,5.84422,-1.32272,5.88422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128939851122: \"f848675e-703b-4ed1-8836-9ff130cda019\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304074
+        "gn:id":2304074,
+        "ovtr:id":"f848675e-703b-4ed1-8836-9ff130cda019"
     },
     "wof:country":"GH",
     "wof:geomhash":"2f6676006b4f581e74ea08136bb4238f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276350587,
-    "wof:lastmodified":1566637979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asin Bereku",
     "wof:parent_id":1108759849,
     "wof:placetype":"locality",

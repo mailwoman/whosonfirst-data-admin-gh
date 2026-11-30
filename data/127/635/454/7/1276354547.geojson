@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.40034,5.91308,-0.36034,5.95308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907232215497: \"6ed674b9-a9e6-49e1-aede-3d73fdd253c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298076
+        "gn:id":2298076,
+        "ovtr:id":"6ed674b9-a9e6-49e1-aede-3d73fdd253c9"
     },
     "wof:country":"GH",
     "wof:geomhash":"6bb5e04aa74bb6eec89b381fb6d1efb7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276354547,
-    "wof:lastmodified":1566637974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mensakrom",
     "wof:parent_id":1108759895,
     "wof:placetype":"locality",

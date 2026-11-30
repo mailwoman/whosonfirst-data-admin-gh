@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.19308,6.20206,-1.15308,6.24206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868013298705: \"9178c27c-d9bc-4d5e-81ae-1e2c18a57882\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304785
+        "gn:id":2304785,
+        "ovtr:id":"9178c27c-d9bc-4d5e-81ae-1e2c18a57882"
     },
     "wof:country":"GH",
     "wof:geomhash":"4a71842353fd2e123819072e4be80f29",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293599013,
-    "wof:lastmodified":1566637850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amentia",
     "wof:parent_id":1108759789,
     "wof:placetype":"locality",

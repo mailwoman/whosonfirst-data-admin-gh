@@ -27,6 +27,12 @@
     "lbl:bbox":"0.81333,6.31333,0.85333,6.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864739499989: \"33084e48-f0be-4b32-9db5-68c4ccab1cd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303733
+        "gn:id":2303733,
+        "ovtr:id":"33084e48-f0be-4b32-9db5-68c4ccab1cd2"
     },
     "wof:country":"GH",
     "wof:geomhash":"ca5dad75428d29e8597c11c14a8eb4cd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226557973,
-    "wof:lastmodified":1566638769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avega",
     "wof:parent_id":1108759969,
     "wof:placetype":"locality",

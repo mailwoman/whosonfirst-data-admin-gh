@@ -27,6 +27,12 @@
     "lbl:bbox":"-2.52,7.58,-2.48,7.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091333283210: \"43af3d1f-d4d0-43cf-8bc9-5aebce42f555\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2300887
+        "gn:id":2300887,
+        "ovtr:id":"43af3d1f-d4d0-43cf-8bc9-5aebce42f555"
     },
     "wof:country":"GH",
     "wof:geomhash":"e35176e6ee1064dd55b66089ebb5baea",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243274239,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Forikrom",
     "wof:parent_id":1108759819,
     "wof:placetype":"locality",

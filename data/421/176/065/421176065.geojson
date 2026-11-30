@@ -13,6 +13,13 @@
     "lbl:bbox":"-0.227881,5.541656,-0.187881,5.581656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12640508: \"Taifa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12640508"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -189,6 +196,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12640508,
         "gp:id":28752628,
         "qs_pg:id":1330405,
         "wd:id":"Q15045731"
@@ -206,7 +214,7 @@
         }
     ],
     "wof:id":421176065,
-    "wof:lastmodified":1690921700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taifa",
     "wof:parent_id":1108759901,
     "wof:placetype":"locality",

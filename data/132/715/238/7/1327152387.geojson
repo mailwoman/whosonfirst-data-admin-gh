@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.52081,5.80158,-0.48081,5.84158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250331476451: \"1fc5adb1-3598-45f3-baee-94e34b96132a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296689
+        "gn:id":2296689,
+        "ovtr:id":"1fc5adb1-3598-45f3-baee-94e34b96132a"
     },
     "wof:country":"GH",
     "wof:geomhash":"cb8861cb557f763de3244f6f1bde7669",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327152387,
-    "wof:lastmodified":1566637552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Obenyao",
     "wof:parent_id":1108759897,
     "wof:placetype":"locality",

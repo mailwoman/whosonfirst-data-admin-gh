@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.47289,6.24181,-0.43289,6.28181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712411898840: \"3590f1a4-744d-437f-9cbd-b7f82eaeb5a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303777
+        "gn:id":2303777,
+        "ovtr:id":"3590f1a4-744d-437f-9cbd-b7f82eaeb5a2"
     },
     "wof:country":"GH",
     "wof:geomhash":"1b65c2e4c39f1048f83cc78cb52ebf42",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209332767,
-    "wof:lastmodified":1566638132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atukrom",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

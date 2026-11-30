@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.04124,7.07001,-3.00124,7.11001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284814625276: \"f41e25a5-154d-4228-ae57-f43a8ca03dde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2595379
+        "gn:id":2595379,
+        "ovtr:id":"f41e25a5-154d-4228-ae57-f43a8ca03dde"
     },
     "wof:country":"GH",
     "wof:geomhash":"a7277613047e39d7f2fd44b42c9164eb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209424993,
-    "wof:lastmodified":1566638147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yawkurom",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

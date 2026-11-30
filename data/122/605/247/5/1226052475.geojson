@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.93964,6.29222,-0.89964,6.33222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611421237127: \"cf3269bc-bf3f-47bd-aca3-fdffcfd07f5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303814
+        "gn:id":2303814,
+        "ovtr:id":"cf3269bc-bf3f-47bd-aca3-fdffcfd07f5d"
     },
     "wof:country":"GH",
     "wof:geomhash":"84d2eaaee84a6aa95ad3d1485368453e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226052475,
-    "wof:lastmodified":1566638713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atobriso",
     "wof:parent_id":1108759885,
     "wof:placetype":"locality",

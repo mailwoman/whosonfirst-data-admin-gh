@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.80127,5.68145,-1.76127,5.72145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996189538334: \"122ff3df-5a0e-4709-9bb1-37dacc57d35c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305285
+        "gn:id":2305285,
+        "ovtr:id":"122ff3df-5a0e-4709-9bb1-37dacc57d35c"
     },
     "wof:country":"GH",
     "wof:geomhash":"afade73d7df61497d05ace9c4a5baa2a",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209019037,
-    "wof:lastmodified":1566638061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ajimpoma",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

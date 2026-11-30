@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.6691,6.788,-1.6291,6.828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245582047520: \"8a2934e6-0dc1-40db-a836-12ecf78dc178\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298722
+        "gn:id":2298722,
+        "ovtr:id":"8a2934e6-0dc1-40db-a836-12ecf78dc178"
     },
     "wof:country":"GH",
     "wof:geomhash":"e2e3f440e542bd7b81945cf04697d90b",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259989535,
-    "wof:lastmodified":1566638592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kodeekuma",
     "wof:parent_id":1108759803,
     "wof:placetype":"locality",

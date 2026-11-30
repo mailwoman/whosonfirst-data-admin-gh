@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.72466,9.50297,-0.68466,9.54297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754386294647: \"cf72fb77-e03b-4bc0-a2f8-973699480611\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299191
+        "gn:id":2299191,
+        "ovtr:id":"cf72fb77-e03b-4bc0-a2f8-973699480611"
     },
     "wof:country":"GH",
     "wof:geomhash":"e25d84b6e39313c151ca84c8bdfeef5a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276883489,
-    "wof:lastmodified":1566637933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kpenduli",
     "wof:parent_id":1108759931,
     "wof:placetype":"locality",

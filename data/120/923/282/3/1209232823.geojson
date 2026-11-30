@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.68903,5.43031,-0.64903,5.47031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373268501485: \"35fcfa16-c377-4de1-ab7c-b2e94c50a122\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303646
+        "gn:id":2303646,
+        "ovtr:id":"35fcfa16-c377-4de1-ab7c-b2e94c50a122"
     },
     "wof:country":"GH",
     "wof:geomhash":"1e508838528352c599e4897a2a88e278",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209232823,
-    "wof:lastmodified":1566638091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Awomiro",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.69323,4.98643,-2.65323,5.02643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719136031853: \"921e11a6-0700-4ddc-8a08-ae93e74ccebb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2294317
+        "gn:id":2294317,
+        "ovtr:id":"921e11a6-0700-4ddc-8a08-ae93e74ccebb"
     },
     "wof:country":"GH",
     "wof:geomhash":"04fb2b61f673d6f1c038bb4ffe972707",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310615945,
-    "wof:lastmodified":1566638331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Twenani",
     "wof:parent_id":1108760001,
     "wof:placetype":"locality",

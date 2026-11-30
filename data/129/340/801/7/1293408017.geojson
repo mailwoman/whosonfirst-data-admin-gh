@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.96108,6.96664,-1.92108,7.00664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651407772229: \"fe2f77bc-0c86-4885-a7e1-cfdf0b04de72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298668
+        "gn:id":2298668,
+        "ovtr:id":"fe2f77bc-0c86-4885-a7e1-cfdf0b04de72"
     },
     "wof:country":"GH",
     "wof:geomhash":"95cd79dbc48724adfc8cc46d927f5f26",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293408017,
-    "wof:lastmodified":1566637848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwame Kyemkurom",
     "wof:parent_id":1108759781,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.62,5.88,-0.58,5.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935229190857: \"0a07d42f-6462-42a4-88e5-78580e31bd4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299505
+        "gn:id":2299505,
+        "ovtr:id":"0a07d42f-6462-42a4-88e5-78580e31bd4b"
     },
     "wof:country":"GH",
     "wof:geomhash":"ae74da9e4b3b8872fe691123cc8b92da",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243373559,
-    "wof:lastmodified":1566638462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kojo Fanchuma",
     "wof:parent_id":1108759897,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.99077,7.76884,-1.95077,7.80884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853462167930: \"fdc599b9-c754-4ee2-84c6-8e293c7f84e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296420
+        "gn:id":2296420,
+        "ovtr:id":"fdc599b9-c754-4ee2-84c6-8e293c7f84e0"
     },
     "wof:country":"GH",
     "wof:geomhash":"f55160530f71ead26a1ddc1731cebbf3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343280113,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ofuman",
     "wof:parent_id":1108759837,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.26469,6.29955,-0.22469,6.33955",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653644293939: \"26c2a694-ea32-4649-8984-d4d446ad98f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302586
+        "gn:id":2302586,
+        "ovtr:id":"26c2a694-ea32-4649-8984-d4d446ad98f7"
     },
     "wof:country":"GH",
     "wof:geomhash":"742ba1ff0d43556d4808cbb0144b5d6a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327348401,
-    "wof:lastmodified":1566637571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Breponsu",
     "wof:parent_id":1108759899,
     "wof:placetype":"locality",

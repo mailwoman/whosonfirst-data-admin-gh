@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.93695,6.64789,-0.89695,6.68789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855721086105: \"f50f403f-3d27-48aa-9b2c-d045515ae636\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296257
+        "gn:id":2296257,
+        "ovtr:id":"f50f403f-3d27-48aa-9b2c-d045515ae636"
     },
     "wof:country":"GH",
     "wof:geomhash":"797995ec5b8fb80c8c6c6e97f541eb55",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310319853,
-    "wof:lastmodified":1566638298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osuben",
     "wof:parent_id":1108759889,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.03209,9.46596,-0.99209,9.50596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593574452375: \"c871ff45-6136-440a-b793-e027e3af1fc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302474
+        "gn:id":2302474,
+        "ovtr:id":"c871ff45-6136-440a-b793-e027e3af1fc8"
     },
     "wof:country":"GH",
     "wof:geomhash":"b92e3f072ae7250c0dc615e53b23767c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193030665,
-    "wof:lastmodified":1566638194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulawn",
     "wof:parent_id":1108759935,
     "wof:placetype":"locality",

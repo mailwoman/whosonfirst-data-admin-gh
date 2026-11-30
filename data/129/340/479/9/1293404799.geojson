@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.65636,10.27575,-0.61636,10.31575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332314190022: \"39465dc3-da48-482a-b8bc-b1095ef3253a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296085
+        "gn:id":2296085,
+        "ovtr:id":"39465dc3-da48-482a-b8bc-b1095ef3253a"
     },
     "wof:country":"GH",
     "wof:geomhash":"aaab36e8232c6d2dce1d166d5a8bb42e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293404799,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parogo",
     "wof:parent_id":1108759937,
     "wof:placetype":"locality",

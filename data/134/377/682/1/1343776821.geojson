@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.84537,6.32021,-2.80537,6.36021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516222901445: \"fcea587f-5cff-4275-91b0-97d07f877a89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2300274
+        "gn:id":2300274,
+        "ovtr:id":"fcea587f-5cff-4275-91b0-97d07f877a89"
     },
     "wof:country":"GH",
     "wof:geomhash":"31514ad31daa54447adc1907f733f18d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343776821,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gyabeso",
     "wof:parent_id":1108760003,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.90623,7.5753,-2.86623,7.6153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827695808769: \"73ced41c-d4f2-4dd3-9870-7866e537bb14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301667
+        "gn:id":2301667,
+        "ovtr:id":"73ced41c-d4f2-4dd3-9870-7866e537bb14"
     },
     "wof:country":"GH",
     "wof:geomhash":"f273938ebd8e1d22e4d98b30b87aa3af",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259889785,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dodosua",
     "wof:parent_id":1108759823,
     "wof:placetype":"locality",

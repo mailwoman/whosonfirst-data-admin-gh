@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.4706,7.08009,-1.4306,7.12009",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345403998309: \"ec73cc3c-6d93-43d3-a83f-56012be10183\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296008
+        "gn:id":2296008,
+        "ovtr:id":"ec73cc3c-6d93-43d3-a83f-56012be10183"
     },
     "wof:country":"GH",
     "wof:geomhash":"68b9685acce2bc8cbdaac28ad8c8a70e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193030603,
-    "wof:lastmodified":1566638196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penton",
     "wof:parent_id":1108759809,
     "wof:placetype":"locality",

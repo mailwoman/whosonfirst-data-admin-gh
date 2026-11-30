@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.60764,7.47303,-2.56764,7.51303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437644546495: \"a639992d-6b3e-4cfc-9a4a-ffc1e414db30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305058
+        "gn:id":2305058,
+        "ovtr:id":"a639992d-6b3e-4cfc-9a4a-ffc1e414db30"
     },
     "wof:country":"GH",
     "wof:geomhash":"fb89a84b2353b6cf2f596e313932c924",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360295609,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akrofro",
     "wof:parent_id":1108759819,
     "wof:placetype":"locality",

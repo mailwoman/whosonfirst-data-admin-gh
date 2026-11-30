@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.97066,7.61504,-1.93066,7.65504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955774302325: \"12c8c647-44a6-4f9b-9b96-641ad3bd2d69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303113
+        "gn:id":2303113,
+        "ovtr:id":"12c8c647-44a6-4f9b-9b96-641ad3bd2d69"
     },
     "wof:country":"GH",
     "wof:geomhash":"ed6d927408b20c2e3961e115eb244c10",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310215153,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesedan",
     "wof:parent_id":1108759837,
     "wof:placetype":"locality",

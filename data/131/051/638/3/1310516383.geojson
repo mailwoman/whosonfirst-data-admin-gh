@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.78667,9.41333,-0.74667,9.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726964367488: \"2c4c5a87-7f7c-4a01-88d6-f907410b3594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303459
+        "gn:id":2303459,
+        "ovtr:id":"2c4c5a87-7f7c-4a01-88d6-f907410b3594"
     },
     "wof:country":"GH",
     "wof:geomhash":"a1e0cdf8034b895571c2c9a9654b1e6f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310516383,
-    "wof:lastmodified":1566638362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balahi",
     "wof:parent_id":1108759933,
     "wof:placetype":"locality",

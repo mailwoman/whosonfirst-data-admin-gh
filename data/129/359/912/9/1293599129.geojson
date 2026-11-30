@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.17358,8.93515,-0.13358,8.97515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312483244181: \"ccb12abc-ba8c-4b5a-8043-a46079ae0162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301689
+        "gn:id":2301689,
+        "ovtr:id":"ccb12abc-ba8c-4b5a-8043-a46079ae0162"
     },
     "wof:country":"GH",
     "wof:geomhash":"fcc0be02942160ec98679da53cef5b6d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293599129,
-    "wof:lastmodified":1566637851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Djonajile",
     "wof:parent_id":1108759927,
     "wof:placetype":"locality",

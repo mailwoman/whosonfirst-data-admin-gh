@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.59122,6.35271,-1.55122,6.39271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519903189956: \"9885e55e-7ac4-4ac6-a5dc-f0d430f62b6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299662
+        "gn:id":2299662,
+        "ovtr:id":"9885e55e-7ac4-4ac6-a5dc-f0d430f62b6a"
     },
     "wof:country":"GH",
     "wof:geomhash":"47a5cad1520b02d9a0a858e9c1fa1b74",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1292918183,
-    "wof:lastmodified":1566637875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kansere",
     "wof:parent_id":1108759783,
     "wof:placetype":"locality",

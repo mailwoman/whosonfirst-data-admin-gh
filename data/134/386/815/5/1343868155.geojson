@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.57717,6.6826,-0.53717,6.7226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327143495784: \"ce2d3231-8d85-4b9c-a415-a1fad4277e27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297473
+        "gn:id":2297473,
+        "ovtr:id":"ce2d3231-8d85-4b9c-a415-a1fad4277e27"
     },
     "wof:country":"GH",
     "wof:geomhash":"2eafc8f025148c507e3b79c5009bf341",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343868155,
-    "wof:lastmodified":1566637773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nchinichini",
     "wof:parent_id":1108759889,
     "wof:placetype":"locality",

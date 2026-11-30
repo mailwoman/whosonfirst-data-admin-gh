@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.65483,6.37109,-2.61483,6.41109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859495702024: \"ee070c4d-daa1-4f5f-895f-68791ceba87f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305642
+        "gn:id":2305642,
+        "ovtr:id":"ee070c4d-daa1-4f5f-895f-68791ceba87f"
     },
     "wof:country":"GH",
     "wof:geomhash":"a49aa2b14bc83c73c25a2ed14f33ddd4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226664421,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Afrimakrom",
     "wof:parent_id":1108760009,
     "wof:placetype":"locality",

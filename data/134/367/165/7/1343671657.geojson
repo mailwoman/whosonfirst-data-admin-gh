@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.71467,7.68754,-1.67467,7.72754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702392508927: \"bccd3586-36b3-4577-b25a-040a24819090\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302931
+        "gn:id":2302931,
+        "ovtr:id":"bccd3586-36b3-4577-b25a-040a24819090"
     },
     "wof:country":"GH",
     "wof:geomhash":"17f0484cb79efe4cbaacc9796f12fad4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343671657,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boaben",
     "wof:parent_id":1108759827,
     "wof:placetype":"locality",

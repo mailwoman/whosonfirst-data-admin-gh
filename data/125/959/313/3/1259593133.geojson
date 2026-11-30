@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.41107,5.08167,-1.37107,5.12167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977201002235: \"72a0a9f5-0447-4e76-9566-5e1ada1ec911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301131
+        "gn:id":2301131,
+        "ovtr:id":"72a0a9f5-0447-4e76-9566-5e1ada1ec911"
     },
     "wof:country":"GH",
     "wof:geomhash":"2f1df65c138e1eab49dbb5581dabd058",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259593133,
-    "wof:lastmodified":1566638645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Esamang",
     "wof:parent_id":1108759859,
     "wof:placetype":"locality",

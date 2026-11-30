@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.36197,5.8358,-0.32197,5.8758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809266267135: \"7bc71741-24c9-4327-9cc1-3759ca921f89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302418
+        "gn:id":2302418,
+        "ovtr:id":"7bc71741-24c9-4327-9cc1-3759ca921f89"
     },
     "wof:country":"GH",
     "wof:geomhash":"87aaf5c50d913debb546352d1fa1ccc6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293113159,
-    "wof:lastmodified":1566637886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buokrom",
     "wof:parent_id":1108759873,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"1.14944,6.14,1.18944,6.18",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139316528791: \"aa744ef1-4af8-4035-9a24-df27b67d73b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2589861
+        "gn:id":2589861,
+        "ovtr:id":"aa744ef1-4af8-4035-9a24-df27b67d73b8"
     },
     "wof:country":"GH",
     "wof:geomhash":"2022a8b21ed3560f84de1442affc3f40",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276426423,
-    "wof:lastmodified":1566637947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akporkploe",
     "wof:parent_id":1108759983,
     "wof:placetype":"locality",

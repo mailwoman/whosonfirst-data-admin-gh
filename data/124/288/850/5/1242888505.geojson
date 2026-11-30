@@ -26,6 +26,12 @@
     "lbl:bbox":"0.13128,10.45114,0.17128,10.49114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123413607630: \"ec6833eb-850b-4dd6-80cf-c486ba3fce20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298846
+        "gn:id":2298846,
+        "ovtr:id":"ec6833eb-850b-4dd6-80cf-c486ba3fce20"
     },
     "wof:country":"GH",
     "wof:geomhash":"4c676667ef123db10ad1360723ca43b8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242888505,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kungkungbonge",
     "wof:parent_id":1108759917,
     "wof:placetype":"locality",

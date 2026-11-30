@@ -26,6 +26,12 @@
     "lbl:bbox":"0.96187,5.86726,1.00187,5.90726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389051093134: \"c2e7afbd-d4d3-42c0-bc29-7c3d7b9cab7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301372
+        "gn:id":2301372,
+        "ovtr:id":"c2e7afbd-d4d3-42c0-bc29-7c3d7b9cab7e"
     },
     "wof:country":"GH",
     "wof:geomhash":"397087c6c83ee203779462089214abb4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209324787,
-    "wof:lastmodified":1566638113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dzelukofe",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

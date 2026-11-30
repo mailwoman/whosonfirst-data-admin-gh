@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.58439,6.73733,-1.54439,6.77733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645895604151: \"4c91a77e-e20c-41d4-b29a-791cf1ce1d29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305251
+        "gn:id":2305251,
+        "ovtr:id":"4c91a77e-e20c-41d4-b29a-791cf1ce1d29"
     },
     "wof:country":"GH",
     "wof:geomhash":"045c0f07ff2ec4eb02dcd2fc84eeaa9a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242692401,
-    "wof:lastmodified":1566638513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adwuman",
     "wof:parent_id":1108759803,
     "wof:placetype":"locality",

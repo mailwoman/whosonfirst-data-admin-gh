@@ -27,6 +27,12 @@
     "lbl:bbox":"0.28,5.76333,0.32,5.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912131427887: \"12c6772f-d977-4378-8fa3-7e7ace748578\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298417
+        "gn:id":2298417,
+        "ovtr:id":"12c6772f-d977-4378-8fa3-7e7ace748578"
     },
     "wof:country":"GH",
     "wof:geomhash":"9a26a2f477a6b703baed8f8bf2a837ac",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260295075,
-    "wof:lastmodified":1566638227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lekponguno",
     "wof:parent_id":1108759907,
     "wof:placetype":"locality",

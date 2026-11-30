@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.85793,6.28018,-1.81793,6.32018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014031165653: \"db5b8a27-33cf-4559-ba76-98582cc675a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2306160
+        "gn:id":2306160,
+        "ovtr:id":"db5b8a27-33cf-4559-ba76-98582cc675a3"
     },
     "wof:country":"GH",
     "wof:geomhash":"30baf69f823ebab17bc9a2d0fda6330e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343280085,
-    "wof:lastmodified":1566637767,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abuakwa",
     "wof:parent_id":1108759783,
     "wof:placetype":"locality",

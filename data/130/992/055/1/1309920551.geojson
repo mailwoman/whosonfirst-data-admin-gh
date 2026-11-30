@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.57291,8.06297,-2.53291,8.10297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101995582495: \"511727fc-d78e-47c6-a19b-d8eed0a904d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302080
+        "gn:id":2302080,
+        "ovtr:id":"511727fc-d78e-47c6-a19b-d8eed0a904d4"
     },
     "wof:country":"GH",
     "wof:geomhash":"88a0063832a3c0206bece9511214e397",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309920551,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dadiem",
     "wof:parent_id":1108759823,
     "wof:placetype":"locality",

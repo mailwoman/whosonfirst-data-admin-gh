@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.55358,5.02177,-1.51358,5.06177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189632884361: \"147c011e-050f-4f40-8cd1-8883dee20680\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2306180
+        "gn:id":2306180,
+        "ovtr:id":"147c011e-050f-4f40-8cd1-8883dee20680"
     },
     "wof:country":"GH",
     "wof:geomhash":"3019aebf933451972c17332a14f6b6a1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344167031,
-    "wof:lastmodified":1566637745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abrobcano",
     "wof:parent_id":1108759859,
     "wof:placetype":"locality",

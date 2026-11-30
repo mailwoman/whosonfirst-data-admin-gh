@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.05879,10.2049,-1.01879,10.2449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995932240084: \"fef433fe-dd76-4829-ad28-5ba94633dd51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2294046
+        "gn:id":2294046,
+        "ovtr:id":"fef433fe-dd76-4829-ad28-5ba94633dd51"
     },
     "wof:country":"GH",
     "wof:geomhash":"4733ef19717eb616eb1193d134fa39e9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343373575,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wiema",
     "wof:parent_id":1108759937,
     "wof:placetype":"locality",

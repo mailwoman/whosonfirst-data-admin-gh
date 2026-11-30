@@ -26,6 +26,12 @@
     "lbl:bbox":"0.167,10.27617,0.207,10.31617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313259351646: \"1e906ab7-b3d6-4e1e-877e-1d9e907a01e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297496
+        "gn:id":2297496,
+        "ovtr:id":"1e906ab7-b3d6-4e1e-877e-1d9e907a01e0"
     },
     "wof:country":"GH",
     "wof:geomhash":"9cd8cd2496210ce584db099d8b3db539",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276350379,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nawiogu",
     "wof:parent_id":1108759929,
     "wof:placetype":"locality",

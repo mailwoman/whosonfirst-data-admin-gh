@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.4346,7.60666,-1.3946,7.64666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352016449631: \"c20d906a-6e4d-4e67-9823-d63901071fc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295966
+        "gn:id":2295966,
+        "ovtr:id":"c20d906a-6e4d-4e67-9823-d63901071fc4"
     },
     "wof:country":"GH",
     "wof:geomhash":"cb105d4a85f87fe88785701eac37a9db",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225962403,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pienyina",
     "wof:parent_id":1108759827,
     "wof:placetype":"locality",

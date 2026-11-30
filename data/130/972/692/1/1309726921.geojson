@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.73667,9.36333,-0.69667,9.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400843190534: \"12a92b1d-1fda-4d63-b3e5-75a5524ffbbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303497
+        "gn:id":2303497,
+        "ovtr:id":"12a92b1d-1fda-4d63-b3e5-75a5524ffbbb"
     },
     "wof:country":"GH",
     "wof:geomhash":"514718062ddd484da594922c15e43c7a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309726921,
-    "wof:lastmodified":1566638434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahalahi",
     "wof:parent_id":1108759933,
     "wof:placetype":"locality",

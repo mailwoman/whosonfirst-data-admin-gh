@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.0235,7.59627,-1.9835,7.63627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547171009767: \"2d8e87cb-faf7-4532-bf51-4d27b0dc1563\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305052
+        "gn:id":2305052,
+        "ovtr:id":"2d8e87cb-faf7-4532-bf51-4d27b0dc1563"
     },
     "wof:country":"GH",
     "wof:geomhash":"b333513620252ae8b54089b98ab4823e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225962401,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akrofrum",
     "wof:parent_id":1108759837,
     "wof:placetype":"locality",

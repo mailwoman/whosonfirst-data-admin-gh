@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.62522,6.46544,-0.58522,6.50544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578410060296: \"97cc130f-3a3e-4b7b-baa9-67a0f43d2b32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297796
+        "gn:id":2297796,
+        "ovtr:id":"97cc130f-3a3e-4b7b-baa9-67a0f43d2b32"
     },
     "wof:country":"GH",
     "wof:geomhash":"db9b4a1059a27af31edc1b73b24340d1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243381659,
-    "wof:lastmodified":1566638459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Munsia",
     "wof:parent_id":1108759889,
     "wof:placetype":"locality",

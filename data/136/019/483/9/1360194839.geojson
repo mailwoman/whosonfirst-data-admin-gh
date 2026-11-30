@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.0296,9.24716,-0.9896,9.28716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867208040636: \"d0e57bd4-902a-4e80-ae0b-16f65872530a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295600
+        "gn:id":2295600,
+        "ovtr:id":"d0e57bd4-902a-4e80-ae0b-16f65872530a"
     },
     "wof:country":"GH",
     "wof:geomhash":"cf78e2c9d22f1ff3477eaa1a0ff4c12d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360194839,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangpala",
     "wof:parent_id":1108759921,
     "wof:placetype":"locality",

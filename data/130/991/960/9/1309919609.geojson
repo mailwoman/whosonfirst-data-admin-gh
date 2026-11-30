@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.55872,5.58783,-0.51872,5.62783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088227001793: \"65d5e298-adf0-4e68-8b21-8b19a610cbb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305004
+        "gn:id":2305004,
+        "ovtr:id":"65d5e298-adf0-4e68-8b21-8b19a610cbb9"
     },
     "wof:country":"GH",
     "wof:geomhash":"133401dbf09ea37c70b4509a020383d6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309919609,
-    "wof:lastmodified":1566638405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akubrefa",
     "wof:parent_id":1108759853,
     "wof:placetype":"locality",

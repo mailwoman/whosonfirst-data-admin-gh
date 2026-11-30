@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.4594,6.66519,-1.4194,6.70519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422379157433: \"9e51dbfc-c530-4e1d-8385-63c0f1d91387\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2306448
+        "gn:id":2306448,
+        "ovtr:id":"9e51dbfc-c530-4e1d-8385-63c0f1d91387"
     },
     "wof:country":"GH",
     "wof:geomhash":"4f51bc4db8cbe24832a8a08650deac76",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276999705,
-    "wof:lastmodified":1566638034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abanasi",
     "wof:parent_id":1108759795,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.43669,6.75768,-2.39669,6.79768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231029688107: \"8efb5c10-bfdf-40d3-9fa4-5d81e36aa62c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302078
+        "gn:id":2302078,
+        "ovtr:id":"8efb5c10-bfdf-40d3-9fa4-5d81e36aa62c"
     },
     "wof:country":"GH",
     "wof:geomhash":"334177c6091a016624ef7a9d16717248",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242587667,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dadiesoaba",
     "wof:parent_id":1108759813,
     "wof:placetype":"locality",

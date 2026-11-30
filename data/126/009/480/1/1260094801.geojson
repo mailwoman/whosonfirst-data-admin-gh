@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.26785,6.798,-1.22785,6.838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554684692014: \"a8dbf98f-493d-4baf-975a-c78166f7b69c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2294145
+        "gn:id":2294145,
+        "ovtr:id":"a8dbf98f-493d-4baf-975a-c78166f7b69c"
     },
     "wof:country":"GH",
     "wof:geomhash":"8c4d13b0b9d5d798ee0c773ac25d191d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260094801,
-    "wof:lastmodified":1566638209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waraponso",
     "wof:parent_id":1108759807,
     "wof:placetype":"locality",

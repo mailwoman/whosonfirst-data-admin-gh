@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.39873,4.92814,-2.35873,4.96814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691275381165: \"50fbc6b8-e327-4d05-a772-d2848899120b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304042
+        "gn:id":2304042,
+        "ovtr:id":"50fbc6b8-e327-4d05-a772-d2848899120b"
     },
     "wof:country":"GH",
     "wof:geomhash":"0c0cbb515699a8e1610c1cad6a11fd33",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276137785,
-    "wof:lastmodified":1566637988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asrunun",
     "wof:parent_id":1108760007,
     "wof:placetype":"locality",

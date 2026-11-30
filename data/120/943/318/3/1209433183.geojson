@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.01321,6.70834,-1.97321,6.74834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271449004486: \"7f5e364d-82a5-4bed-8b0a-facabd52151b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305125
+        "gn:id":2305125,
+        "ovtr:id":"7f5e364d-82a5-4bed-8b0a-facabd52151b"
     },
     "wof:country":"GH",
     "wof:geomhash":"d8606ac1a801c2dc10e10606b05bb53a",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209433183,
-    "wof:lastmodified":1566638154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akonchi",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

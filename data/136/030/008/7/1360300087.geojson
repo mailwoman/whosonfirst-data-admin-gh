@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.22178,6.6977,-2.18178,6.7377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805977575452: \"efb49937-a624-43da-909f-cd71df4c8cd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299725
+        "gn:id":2299725,
+        "ovtr:id":"efb49937-a624-43da-909f-cd71df4c8cd2"
     },
     "wof:country":"GH",
     "wof:geomhash":"7fd6cd8f659eed5f14820a1904b0bdb3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360300087,
-    "wof:lastmodified":1566638375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasifie",
     "wof:parent_id":1108759791,
     "wof:placetype":"locality",

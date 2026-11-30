@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.9007,6.88009,-1.8607,6.92009",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545716498466: \"1b1bdf0b-332e-4b8f-a134-0658de4fa18a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295872
+        "gn:id":2295872,
+        "ovtr:id":"1b1bdf0b-332e-4b8f-a134-0658de4fa18a"
     },
     "wof:country":"GH",
     "wof:geomhash":"4515d0b5442a68d1bf969d7bcae7f024",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242595973,
-    "wof:lastmodified":1566638499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potikurom",
     "wof:parent_id":1108759781,
     "wof:placetype":"locality",

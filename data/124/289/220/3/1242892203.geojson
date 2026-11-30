@@ -26,6 +26,12 @@
     "lbl:bbox":"0.54056,7.74977,0.58056,7.78977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333736184884: \"3098c3d0-e0c2-46c3-adf2-bd5699799b5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304704
+        "gn:id":2304704,
+        "ovtr:id":"3098c3d0-e0c2-46c3-adf2-bd5699799b5d"
     },
     "wof:country":"GH",
     "wof:geomhash":"33da02d4403918a98bf8ff0b4e8e271b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242892203,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampeyo",
     "wof:parent_id":1108759979,
     "wof:placetype":"locality",

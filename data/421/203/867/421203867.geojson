@@ -13,6 +13,12 @@
     "lbl:bbox":"-0.8593,9.38078,-0.8193,9.42078",
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=421203867 name=A\u0142ch\u02bc\u012f\u02bc be\u02bcest\u0142\u02bc\u00f3n\u00ed language=nav privateuse=preferred: \"The Navajo row is the word for the food tamale ('wrapped around itself'), taken from the wrong encyclopedia article, not a name of the Ghanaian city.\"",
+            "property":"name:nav_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.7,
@@ -181,9 +187,6 @@
     ],
     "name:msa_x_preferred":[
         "Tamale"
-    ],
-    "name:nav_x_preferred":[
-        "A\u0142ch\u02bc\u012f\u02bc be\u02bcest\u0142\u02bc\u00f3n\u00ed"
     ],
     "name:nld_x_preferred":[
         "Tamale"
@@ -417,7 +420,7 @@
         }
     ],
     "wof:id":421203867,
-    "wof:lastmodified":1690921691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamale",
     "wof:parent_id":1108759933,
     "wof:placetype":"locality",

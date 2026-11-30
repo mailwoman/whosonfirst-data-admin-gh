@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.76409,10.62459,-2.72409,10.66459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347719498955: \"fd632951-be1d-423d-8586-a07533ce6c3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301536
+        "gn:id":2301536,
+        "ovtr:id":"fd632951-be1d-423d-8586-a07533ce6c3b"
     },
     "wof:country":"GH",
     "wof:geomhash":"0d9f8e1d964222fe72672a861fc09e3b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209329107,
-    "wof:lastmodified":1566638119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doweni",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.71715,7.60014,-2.67715,7.64014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145338045095: \"136851a0-a458-4210-8ba8-5f345c27028d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2298051
+        "gn:id":2298051,
+        "ovtr:id":"136851a0-a458-4210-8ba8-5f345c27028d"
     },
     "wof:country":"GH",
     "wof:geomhash":"8bf9ff4f35d0e577ab067ee40b225d68",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259898253,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meremano",
     "wof:parent_id":1108759823,
     "wof:placetype":"locality",

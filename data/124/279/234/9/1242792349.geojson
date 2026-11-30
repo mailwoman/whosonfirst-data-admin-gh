@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.16866,6.30418,-0.12866,6.34418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060107493254: \"b983dc54-227d-4794-a8e9-89f7174bc204\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301929
+        "gn:id":2301929,
+        "ovtr:id":"b983dc54-227d-4794-a8e9-89f7174bc204"
     },
     "wof:country":"GH",
     "wof:geomhash":"0d3c4be3036081362591cee675e302f2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242792349,
-    "wof:lastmodified":1566638543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dawa Amanfro",
     "wof:parent_id":1108759891,
     "wof:placetype":"locality",

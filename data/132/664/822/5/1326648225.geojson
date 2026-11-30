@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.27834,5.38867,-1.23834,5.42867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933276766122: \"caf1132d-a105-46e4-9396-de24f918ed20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299292
+        "gn:id":2299292,
+        "ovtr:id":"caf1132d-a105-46e4-9396-de24f918ed20"
     },
     "wof:country":"GH",
     "wof:geomhash":"98e0f319c85ba246c6b253bdedf33044",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326648225,
-    "wof:lastmodified":1566637612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotobebi",
     "wof:parent_id":1108759849,
     "wof:placetype":"locality",

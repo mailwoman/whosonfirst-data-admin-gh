@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.80653,4.85572,-1.76653,4.89572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630826581404: \"45bcbbba-0559-47c7-bdef-9a475f0065b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304838
+        "gn:id":2304838,
+        "ovtr:id":"45bcbbba-0559-47c7-bdef-9a475f0065b0"
     },
     "wof:country":"GH",
     "wof:geomhash":"bf505b47f4d35e31f43f78a0b98b6231",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243472799,
-    "wof:lastmodified":1566638527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amanful",
     "wof:parent_id":1108760011,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.28667,6.29667,-1.24667,6.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017345461197: \"29526875-1108-44d2-a17c-6932f418a73b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304462
+        "gn:id":2304462,
+        "ovtr:id":"29526875-1108-44d2-a17c-6932f418a73b"
     },
     "wof:country":"GH",
     "wof:geomhash":"afab3c05ffc00355ef42524c7afde305",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243186877,
-    "wof:lastmodified":1566638567,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anwiaso",
     "wof:parent_id":1108759783,
     "wof:placetype":"locality",

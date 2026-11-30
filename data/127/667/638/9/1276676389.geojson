@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.64961,5.59044,-1.60961,5.63044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829820972010: \"020448f1-abba-4500-b16e-d9d32c26581b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299917
+        "gn:id":2299917,
+        "ovtr:id":"020448f1-abba-4500-b16e-d9d32c26581b"
     },
     "wof:country":"GH",
     "wof:geomhash":"4c0b21dadf3c0a8aa1660bcb008861f2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276676389,
-    "wof:lastmodified":1566637969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaireku",
     "wof:parent_id":1108759863,
     "wof:placetype":"locality",

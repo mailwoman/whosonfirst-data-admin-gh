@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.12458,6.75792,-1.08458,6.79792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679152171246: \"332b655d-e9cf-4a78-9b68-bbacb620d19b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2300802
+        "gn:id":2300802,
+        "ovtr:id":"332b655d-e9cf-4a78-9b68-bbacb620d19b"
     },
     "wof:country":"GH",
     "wof:geomhash":"70d8635049767dd9ee91238ded64216c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209725719,
-    "wof:lastmodified":1566638158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fwidiem",
     "wof:parent_id":1108759787,
     "wof:placetype":"locality",

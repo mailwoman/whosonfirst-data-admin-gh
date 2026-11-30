@@ -26,6 +26,12 @@
     "lbl:bbox":"0.01306,8.33271,0.05306,8.37271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036044816559: \"089e9c15-c0fd-4a18-8cf5-b89214a4b9e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299961
+        "gn:id":2299961,
+        "ovtr:id":"089e9c15-c0fd-4a18-8cf5-b89214a4b9e7"
     },
     "wof:country":"GH",
     "wof:geomhash":"b1efd1c42f6dc5520100f25e1fa1af8f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326644599,
-    "wof:lastmodified":1566637614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanbowele",
     "wof:parent_id":1108759919,
     "wof:placetype":"locality",

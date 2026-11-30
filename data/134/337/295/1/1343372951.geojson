@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.5168,5.62947,-0.4768,5.66947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465976444394: \"59415fc6-1660-4ca4-b69f-6dd40c7d7cb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2300156
+        "gn:id":2300156,
+        "ovtr:id":"59415fc6-1660-4ca4-b69f-6dd40c7d7cb7"
     },
     "wof:country":"GH",
     "wof:geomhash":"ce0ab405901c22f712cabe4483b5ec4a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343372951,
-    "wof:lastmodified":1566637654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gyeikrodua",
     "wof:parent_id":1108759853,
     "wof:placetype":"locality",

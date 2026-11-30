@@ -27,6 +27,12 @@
     "lbl:bbox":"-1.33667,6.43,-1.29667,6.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243560630102: \"a093789d-85a2-483d-ad1e-f389e86a7f1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2306067
+        "gn:id":2306067,
+        "ovtr:id":"a093789d-85a2-483d-ad1e-f389e86a7f1e"
     },
     "wof:country":"GH",
     "wof:geomhash":"610aed93d9aa69da9a7eed7020be5ef2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226360623,
-    "wof:lastmodified":1566638791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Achiasi",
     "wof:parent_id":1108759795,
     "wof:placetype":"locality",

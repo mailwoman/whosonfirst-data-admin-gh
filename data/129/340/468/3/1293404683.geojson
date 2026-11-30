@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.91061,5.0739,-2.87061,5.1139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092651776144: \"b47d5d42-0500-4078-bb5a-b264c0296bd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303551
+        "gn:id":2303551,
+        "ovtr:id":"b47d5d42-0500-4078-bb5a-b264c0296bd4"
     },
     "wof:country":"GH",
     "wof:geomhash":"ab00ff15e5f1788987f72384e1c34654",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293404683,
-    "wof:lastmodified":1566637847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azengazo",
     "wof:parent_id":1108760001,
     "wof:placetype":"locality",

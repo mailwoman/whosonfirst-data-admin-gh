@@ -26,6 +26,12 @@
     "lbl:bbox":"0.21859,5.73926,0.25859,5.77926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444774870586: \"a308b5d1-159d-45bc-aebf-819e7c17a526\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2304606
+        "gn:id":2304606,
+        "ovtr:id":"a308b5d1-159d-45bc-aebf-819e7c17a526"
     },
     "wof:country":"GH",
     "wof:geomhash":"9ac7361add556616524615a4f9395847",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260295009,
-    "wof:lastmodified":1566638227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anhwiam",
     "wof:parent_id":1108759907,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.57623,6.47273,-1.53623,6.51273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498345299359: \"e580566d-c884-4c99-9c0e-bafa665889d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2301068
+        "gn:id":2301068,
+        "ovtr:id":"e580566d-c884-4c99-9c0e-bafa665889d6"
     },
     "wof:country":"GH",
     "wof:geomhash":"24f2962edacb012d93c863a9526bdd90",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260090341,
-    "wof:lastmodified":1566638212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asumeja",
     "wof:parent_id":1108759783,
     "wof:placetype":"locality",

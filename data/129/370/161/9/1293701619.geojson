@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.32,5.08,-2.28,5.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734576159968: \"bca01b31-2e89-4acc-a43c-1dd11f5a697a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302804
+        "gn:id":2302804,
+        "ovtr:id":"bca01b31-2e89-4acc-a43c-1dd11f5a697a"
     },
     "wof:country":"GH",
     "wof:geomhash":"65712779ee30348b745ce6f822ddfc00",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293701619,
-    "wof:lastmodified":1566637828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bombokrom",
     "wof:parent_id":1108760007,
     "wof:placetype":"locality",

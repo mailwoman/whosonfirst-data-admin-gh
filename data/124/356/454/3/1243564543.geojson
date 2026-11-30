@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.63667,9.36333,-2.59667,9.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220854010739: \"af1efd04-a41f-4105-aa4f-105106c14795\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2300633
+        "gn:id":2300633,
+        "ovtr:id":"af1efd04-a41f-4105-aa4f-105106c14795"
     },
     "wof:country":"GH",
     "wof:geomhash":"1ba36a1045396f6105f508a235ddaad6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243564543,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glinikula",
     "wof:parent_id":1108759913,
     "wof:placetype":"locality",

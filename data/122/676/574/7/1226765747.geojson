@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.77747,6.57399,-0.73747,6.61399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335170395989: \"0237c1b7-75c1-4ffe-a814-c93a119ae535\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296644
+        "gn:id":2296644,
+        "ovtr:id":"0237c1b7-75c1-4ffe-a814-c93a119ae535"
     },
     "wof:country":"GH",
     "wof:geomhash":"32cb289f2895175c90ece1bd1452fcb1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226765747,
-    "wof:lastmodified":1566638750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Obomen",
     "wof:parent_id":1108759889,
     "wof:placetype":"locality",

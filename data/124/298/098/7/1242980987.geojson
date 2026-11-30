@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.26577,6.33043,-2.22577,6.37043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600292074249: \"5d53582f-dca1-4253-84d5-a4ba317a6dac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305745
+        "gn:id":2305745,
+        "ovtr:id":"5d53582f-dca1-4253-84d5-a4ba317a6dac"
     },
     "wof:country":"GH",
     "wof:geomhash":"e285f59b8dd8c58aed513b718d977c8c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242980987,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adupre",
     "wof:parent_id":1108759999,
     "wof:placetype":"locality",

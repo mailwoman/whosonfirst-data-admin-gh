@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.67643,10.30553,-0.63643,10.34553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048854878665: \"d507d8eb-ea61-44c6-8b64-d51fb9def626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297744
+        "gn:id":2297744,
+        "ovtr:id":"d507d8eb-ea61-44c6-8b64-d51fb9def626"
     },
     "wof:country":"GH",
     "wof:geomhash":"7facceeedb8e99dede8ec41311b96950",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209014329,
-    "wof:lastmodified":1566638064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabuluga",
     "wof:parent_id":85632189,
     "wof:placetype":"locality",

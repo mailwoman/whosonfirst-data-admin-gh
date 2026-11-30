@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.24407,6.80395,-2.20407,6.84395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693861840037: \"7008a716-a2e6-4f0d-a83a-4f497d92a3cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2302722
+        "gn:id":2302722,
+        "ovtr:id":"7008a716-a2e6-4f0d-a83a-4f497d92a3cf"
     },
     "wof:country":"GH",
     "wof:geomhash":"f910efedec5a2e11fbd03c872bb9b3f5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309923781,
-    "wof:lastmodified":1566638416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abansuaso",
     "wof:parent_id":1108759777,
     "wof:placetype":"locality",

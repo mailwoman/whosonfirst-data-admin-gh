@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.60112,5.63653,-0.56112,5.67653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868637207697: \"f22f94fe-0b8f-4870-a2bd-c732e1889af3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2296614
+        "gn:id":2296614,
+        "ovtr:id":"f22f94fe-0b8f-4870-a2bd-c732e1889af3"
     },
     "wof:country":"GH",
     "wof:geomhash":"dc75b591ae12a1e363d96fe0906bc78a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293901271,
-    "wof:lastmodified":1566637813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Obrachere",
     "wof:parent_id":1108759853,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.39003,5.91545,-1.35003,5.95545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940280677920: \"8262ed7a-3410-45d8-b159-45e37708b0cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305953
+        "gn:id":2305953,
+        "ovtr:id":"8262ed7a-3410-45d8-b159-45e37708b0cf"
     },
     "wof:country":"GH",
     "wof:geomhash":"a60460609ae6bbed35d58733c8a307f6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343967943,
-    "wof:lastmodified":1566637649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adansi Prasu",
     "wof:parent_id":1108759849,
     "wof:placetype":"locality",

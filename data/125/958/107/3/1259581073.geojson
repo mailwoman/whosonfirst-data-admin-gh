@@ -26,6 +26,12 @@
     "lbl:bbox":"0.16228,8.66752,0.20228,8.70752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429033268218: \"4812a05f-84b8-4f66-a7ec-6fd3e86de43b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9166004
+        "gn:id":9166004,
+        "ovtr:id":"4812a05f-84b8-4f66-a7ec-6fd3e86de43b"
     },
     "wof:country":"GH",
     "wof:geomhash":"1e0df3ecb51e4984c4f85d47d37f6263",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259581073,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Domanko",
     "wof:parent_id":1108759989,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"0.64244,8.28074,0.68244,8.32074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755053588408: \"85ae3024-4d8c-4cc4-8cb4-a79f91e9c38c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2299632
+        "gn:id":2299632,
+        "ovtr:id":"85ae3024-4d8c-4cc4-8cb4-a79f91e9c38c"
     },
     "wof:country":"GH",
     "wof:geomhash":"04a1fb248a0b8d5dd51001e9814c8597",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360099781,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyillinga",
     "wof:parent_id":1108759989,
     "wof:placetype":"locality",

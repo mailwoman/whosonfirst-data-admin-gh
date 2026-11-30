@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.16725,6.212,-0.12725,6.252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931190745036: \"974b5390-e42e-45c6-84f3-afe492fffa4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305171
+        "gn:id":2305171,
+        "ovtr:id":"974b5390-e42e-45c6-84f3-afe492fffa4f"
     },
     "wof:country":"GH",
     "wof:geomhash":"4e4d323bb64531af9a71b7fe4dad47db",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193025773,
-    "wof:lastmodified":1566638199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aketebwo",
     "wof:parent_id":1108759899,
     "wof:placetype":"locality",

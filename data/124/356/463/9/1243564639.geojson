@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.92891,6.92383,-1.88891,6.96383",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591745423032: \"13a620fa-eac6-47ca-bda8-7357de1e8f13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2297120
+        "gn:id":2297120,
+        "ovtr:id":"13a620fa-eac6-47ca-bda8-7357de1e8f13"
     },
     "wof:country":"GH",
     "wof:geomhash":"14a046d7e692eb99c17f0fa55a44a8de",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243564639,
-    "wof:lastmodified":1566638535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asuadei",
     "wof:parent_id":1108759781,
     "wof:placetype":"locality",

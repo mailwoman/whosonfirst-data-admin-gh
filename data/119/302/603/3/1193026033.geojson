@@ -27,6 +27,12 @@
     "lbl:bbox":"-1.38667,6.43,-1.34667,6.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949706018530: \"492600e4-c926-497b-ab9a-e4d8bee813ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2293936
+        "gn:id":2293936,
+        "ovtr:id":"492600e4-c926-497b-ab9a-e4d8bee813ac"
     },
     "wof:country":"GH",
     "wof:geomhash":"78fab1e3dfc8df344eac070d2d238831",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193026033,
-    "wof:lastmodified":1566638197,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaapese",
     "wof:parent_id":1108759783,
     "wof:placetype":"locality",

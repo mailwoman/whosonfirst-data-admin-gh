@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.37883,6.00213,-0.33883,6.04213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344774735375: \"9ac08ca9-6887-48fe-b0a4-ae39a254f63c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2305120
+        "gn:id":2305120,
+        "ovtr:id":"9ac08ca9-6887-48fe-b0a4-ae39a254f63c"
     },
     "wof:country":"GH",
     "wof:geomhash":"fed1c104829091ae11ca34b1a59d70b7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293701365,
-    "wof:lastmodified":1566637833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akorabu Kukua",
     "wof:parent_id":1108759895,
     "wof:placetype":"locality",

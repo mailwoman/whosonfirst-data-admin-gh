@@ -26,6 +26,12 @@
     "lbl:bbox":"-1.97309,6.85956,-1.93309,6.89956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504030849496: \"16e94990-8ee6-4d02-af9f-5975f731fe1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2303396
+        "gn:id":2303396,
+        "ovtr:id":"16e94990-8ee6-4d02-af9f-5975f731fe1a"
     },
     "wof:country":"GH",
     "wof:geomhash":"ca7ddd07f99b2facf4c120a40e407fd0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293117037,
-    "wof:lastmodified":1566637888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baaneekurom",
     "wof:parent_id":1108759781,
     "wof:placetype":"locality",

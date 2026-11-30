@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.32464,8.29012,-0.28464,8.33012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118158049374: \"006d7881-c326-4281-9e73-97dc3a012ca8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295756
+        "gn:id":2295756,
+        "ovtr:id":"006d7881-c326-4281-9e73-97dc3a012ca8"
     },
     "wof:country":"GH",
     "wof:geomhash":"09bb9183400fd8a2de7d417700169f58",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276996205,
-    "wof:lastmodified":1795728846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabon Gida",
     "wof:parent_id":1108759919,
     "wof:placetype":"locality",

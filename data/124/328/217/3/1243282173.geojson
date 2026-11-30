@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.84997,10.64039,-0.80997,10.68039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944878487668: \"1360ba41-2927-461d-9f2b-4f31fd33f3d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2294040
+        "gn:id":2294040,
+        "ovtr:id":"1360ba41-2927-461d-9f2b-4f31fd33f3d2"
     },
     "wof:country":"GH",
     "wof:geomhash":"de3484766a3f8f6177958e4d20bcab60",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243282173,
-    "wof:lastmodified":1566638584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Winduri",
     "wof:parent_id":1108759947,
     "wof:placetype":"locality",

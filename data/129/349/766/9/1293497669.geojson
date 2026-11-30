@@ -26,6 +26,12 @@
     "lbl:bbox":"-0.52063,6.30388,-0.48063,6.34388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422972522042: \"0b3b1528-fbc8-4051-8e2e-8388bbc95f72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2295663
+        "gn:id":2295663,
+        "ovtr:id":"0b3b1528-fbc8-4051-8e2e-8388bbc95f72"
     },
     "wof:country":"GH",
     "wof:geomhash":"d72dbfd2bb3930afcb3901c85de559dd",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1293497669,
-    "wof:lastmodified":1566637839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saman",
     "wof:parent_id":1108759881,
     "wof:placetype":"locality",
